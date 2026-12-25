@@ -80,7 +80,7 @@ class RenderTest(unittest.TestCase):
                 return [file.read_bytes() for file in sorted(root.rglob("*.svg"))]
 
             first = render()
-            self.assertEqual(len(first), 60)
+            self.assertEqual(len(first), 57)
             import re
             page = (root / "README.md").read_text()
             self.assertEqual(page.count("<img "), len(re.findall(r'<a href="https://[^"]+"[^>]*><img ', page)))
@@ -145,7 +145,7 @@ class RefreshTest(unittest.TestCase):
             g.build(root, *f.fetch())
             before = (root / "README.md").read_text()
             self.assertNotIn("private-example", before)
-            self.assertIn("public-example", before)
+            self.assertNotIn("public-example", before)
             data["users/" + f.USER]["public_repos"] = 2
             with self.assertRaises(RuntimeError):
                 g.build(root, *f.fetch())

@@ -7,7 +7,6 @@ from generate_assets import BASE,USER,box,txt,path,svg,panel,icon,node,R,W,P,M,D
 
 REPOS=BASE+'?tab=repositories'
 SOURCE=BASE+'/'+USER
-GSoC='https://summerofcode.withgoogle.com/'
 SEARCH='https://github.com/search?q=author%3A'+USER
 LINKED='https://www.linkedin.com/in/ranjanx08'
 def skyline():
@@ -68,7 +67,7 @@ def assemble(root):
     out=[tile('hero','YUG • Ranjan Kumar Sahu • '+USER+' • Portfolio source',BASE+'/My_portfolio'),tile('night','Bengaluru • All projects',REPOS,data=skyline()),dock('nav-', [('PROJECTS',REPOS),('PULL REQUESTS',SEARCH+'&type=pullrequests'),('LINKEDIN',LINKED),('SOURCE',SOURCE)])]
     out.append(section('about','git log --graph',1,SOURCE+'/commits/main'))
     commits=re.findall(r'\]\((https://github.com/[^)]+/commit/[^)]+)\)',md)
-    urls=[GSoC,*commits,'https://www.bosscoderacademy.com/']
+    urls=[BASE+'/touchgrass-ai',*commits,'https://www.bosscoderacademy.com/']
     about=read('about')
     rows=[]
     for i,url in enumerate(urls):
@@ -81,15 +80,14 @@ def assemble(root):
         b+=node(x,27)+txt(85,33,sha,17,P)+box(170,11,80,31,'#320810')+txt(210,32,tag,16,P,'text-anchor="middle"')+txt(266,33,line,19)+txt(956,33,'↗',19,R)
         rows.append(tile('log-'+str(i),line,url,data=svg(54,line,b)))
     out.append('<p>'+ '<br>'.join(rows)+'</p>')
-    out.append(section('stack','ls ~/stack',2,REPOS,'■ IN USE  □ LEARNING'))
-    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('React','https://react.dev/learn'),('Node.js',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('Agentic AI',BASE+'/AI-model'),('REST APIs',BASE+'/CP_HUD'),('Ollama',BASE+'/touchgrass-ai'),('Express',BASE+'/touchgrass-ai')]
-    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,7),('Dev tools',7,11),('AI + APIs',11,15)]):
+    out.append(section('stack','ls ~/stack',2,REPOS))
+    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('Node.js',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('REST APIs',BASE+'/CP_HUD'),('Ollama',BASE+'/touchgrass-ai'),('Express',BASE+'/touchgrass-ai')]
+    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,6),('Dev tools',6,10),('Backend',10,13)]):
         tiles=[tile('category-'+str(k),label,REPOS,20,svg(62,label,txt(9,37,label,17,P),200))]
         for name,url in tech[a:z]:
-            learn=name in ('React','Agentic AI')
-            width=260 if k==0 else 200
-            b=box(4,3,width-9,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(width-22,11,8,8,'none' if learn else R,f'stroke="{P}" class="breathe"')
-            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name+(' • learning' if learn else ''),url,26 if k==0 else 20,svg(62,name,b,width)))
+            width=260 if k!=2 else 200
+            b=box(4,3,width-9,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(width-22,11,8,8,R,f'stroke="{P}" class="breathe"')
+            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name,url,26 if k!=2 else 20,svg(62,name,b,width)))
         out.append('<p>'+''.join(tiles)+'</p>')
     out.append(section('stats','git status',3,SOURCE+'/actions'))
     stats=read('stats')
@@ -129,7 +127,6 @@ def assemble(root):
         b=path('M46 0V72',D,3)+node(46,24)+f'<g transform="translate(0 {30-y})">'+texts+'</g>'
         rows.append(tile('event-'+str(i),url.split('github.com/')[1],url,data=svg(72,url,b)))
     if rows:out.append('<p>'+'<br>'.join(rows)+'</p>')
-    out.append(tile('goal','GSoC preparation',GSoC,data=svg(58,'GSoC',txt(35,36,'GOAL   Prepare for GSoC through open-source contributions  ↗',19,P))))
     out.append(section('connect','whoami --links',7,LINKED))
     out.append(dock('social-', [('GITHUB',BASE),('LINKEDIN',LINKED),('CODECHEF','https://www.codechef.com/users/iyug'),('CODEFORCES','https://codeforces.com/profile/iyug')]))
     out.append(tile('footer','View the latest profile refresh',SOURCE+'/actions/workflows/update-profile.yml'))

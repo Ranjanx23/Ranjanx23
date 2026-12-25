@@ -146,7 +146,7 @@ def fetch():
         raise RuntimeError("Incomplete repository list")
     selected = [
         repos[k]
-        for k in dict.fromkeys(pins + CHOICE + sorted(repos))
+        for k in dict.fromkeys(pins + CHOICE)
         if k in repos and k.lower() != USER.lower()
     ][:4]
     commits = search("commits")

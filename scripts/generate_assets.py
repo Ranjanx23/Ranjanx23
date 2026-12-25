@@ -188,7 +188,7 @@ def hero(raw):
         + "</g>"
         + box(923, 272, 36, 18, R, 'class="cursor"')
     )
-    b += txt(359, 328, "NOW   Java DSA  /  React  /  GSoC preparation", 19, P)
+    b += txt(359, 328, "next_drop     [ REDACTED ]", 19, P)
     b += box(36, 352, 928, 1, D) + txt(36, 384, INTRO, 18)
     return svg(407, "YUG • Ranjan Kumar Sahu • " + INTRO, b)
 
@@ -199,11 +199,11 @@ def node(x, y):
 
 def about():
     rows = [
-        ("HEAD", "goal", "Preparing for Google Summer of Code"),
+        ("HEAD", "ship", "TouchGrass AI turns screen breaks into outdoor missions"),
         ("e2bb54b", "oss", "Added author credit to a GitHub profile README"),
-        ("9a0f114", "java", "Practising DSA through doubly linked lists"),
-        ("7c0748c", "web", "Building responsive layouts and learning React"),
-        ("8d29caf", "agents", "Building a voice assistant and exploring AI agents"),
+        ("9a0f114", "java", "Implemented doubly linked lists in Java"),
+        ("7c0748c", "web", "Built responsive layouts with HTML and CSS"),
+        ("8d29caf", "audio", "Connected speech input to a voice assistant"),
         ("root", "study", "Studying CS (AI & ML) at Bosscoder School of Technology"),
     ]
     b = path("M47 102V322 M47 102Q47 124 69 124V300Q69 322 47 322", "#af1028", 3)
@@ -227,17 +227,11 @@ def icon(name, x, y):
         "GitHub": "M8 24C-1 20 0 8 5 7L5 2L11 5H17L23 2V7C28 9 29 20 19 23V27M9 27V23Q4 25 2 21M8 23L10 21M19 23L18 21",
         "VS Code": "M1 8L5 5L20 16V2L27 5V23L20 26V12L5 23L1 20L20 2M1 8L20 26",
         "Terminal": "M1 4H27V24H1ZM6 10L11 14L6 18M15 18H21",
-        "Agentic AI":"M14 1Q14 14 1 14Q14 14 14 27Q14 14 27 14Q14 14 14 1ZM23 1V7M20 4H26",
         "Ollama":"M4 18V3L10 10Q14 8 18 10L24 3V18Q23 26 14 26T4 18M9 16v1M19 16v1M12 21h4",
         "Express":"M2 14H12C12 5 2 6 2 14S10 22 12 19M15 8L26 21M15 21L26 8",
         "REST APIs": "M8 3Q4 3 5 10L2 14L5 18Q4 25 8 25M20 3Q24 3 23 10L26 14L23 18Q24 25 20 25M11 20L17 8",
     }
-    if name == "React":
-        draw = "".join(
-            f'<ellipse cx="14" cy="14" rx="14" ry="5" transform="rotate({a} 14 14)" stroke="{P}" stroke-width="1.7" fill="none"/>'
-            for a in (0, 60, 120)
-        ) + box(12, 12, 4, 4, P)
-    elif name in ("HTML", "CSS"):
+    if name in ("HTML", "CSS"):
         draw = path("M2 2H26L23 23L14 27L5 23Z", P) + txt(
             9, 20, "5" if name == "HTML" else "3", 17, P
         )
@@ -251,18 +245,13 @@ def icon(name, x, y):
 
 
 def stack():
-    b = (
-        box(650, 32, 10, 10, R)
-        + txt(669, 42, "IN USE", 15, M)
-        + box(757, 32, 10, 10, "none", f'stroke="{P}"')
-        + txt(776, 42, "LEARNING", 15, M)
-    )
+    b = ""
     for i, (label, items) in enumerate(
         [
             ("Programming", "Java Python JavaScript"),
-            ("Web development", "HTML CSS React Node.js"),
+            ("Web development", "HTML CSS Node.js"),
             ("Developer tools", "Git GitHub VS_Code Terminal"),
-            ("AI & APIs", "Agentic_AI REST_APIs Ollama Express"),
+            ("Backend", "REST_APIs Ollama Express"),
         ]
     ):
         y = 83 + 64 * i
@@ -270,7 +259,6 @@ def stack():
         for j, name in enumerate(items.split()):
             name = name.replace("_", " ")
             x = 222 + 188 * j
-            learning = name in ("React", "Agentic AI")
             b += (
                 box(x, y, 178, 47, "#100407", f'stroke="{D}"')
                 + icon(name, x + 10, y + 9)
@@ -280,7 +268,7 @@ def stack():
                     y + 7,
                     8,
                     8,
-                    "none" if learning else R,
+                    R,
                     f'stroke="{P}" class="breathe"',
                 )
             )
@@ -461,16 +449,9 @@ def activity(items):
             + txt(207, y + 6, status, 16, R)
             + txt(310, y + 6, short(repo, 46), 19)
             + txt(964, y + 6, item["updated_at"][:10], 16, M, 'text-anchor="end"')
-            + txt(310, y + 31, short(item["title"], 61), 17, M)
+            + txt(310, y + 31, "View pull request ↗" if pr else "View issue ↗", 17, M)
         )
-    b += txt(
-        36,
-        100 + 68 * len(items),
-        "GOAL   Prepare for GSoC through open-source contributions",
-        18,
-        P,
-    )
-    return panel("open_source", "git log --all", 6, 130 + 68 * len(items), b)
+    return panel("open_source", "git log --all", 6, 97 + 68 * len(items), b)
 
 
 def footer():
@@ -535,11 +516,11 @@ def build(root, avatar, days, selected, langs, items, nums):
         banner("hero", "YUG • Ranjan Kumar Sahu • Bengaluru, India • " + INTRO),
         banner(
             "about",
-            "GSoC preparation • Open source • Java DSA • React • AI agents • Bosscoder School of Technology",
+            "Open source • Java • Web development • Bosscoder School of Technology",
         ),
         banner(
             "stack",
-            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs, Express and Ollama. Learning React and Agentic AI.",
+            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs, Express and Ollama.",
         ),
         banner(
             "stats",
