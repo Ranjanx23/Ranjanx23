@@ -87,8 +87,9 @@ def assemble(root):
         tiles=[tile('category-'+str(k),label,REPOS,20,svg(62,label,txt(9,37,label,17,P),200))]
         for name,url in tech[a:z]:
             learn=name in ('React','Agentic AI')
-            b=box(4,3,191,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(178,11,8,8,'none' if learn else R,f'stroke="{P}" class="breathe"')
-            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name+(' • learning' if learn else ''),url,26 if k==0 else 20,svg(62,name,b,200)))
+            width=260 if k==0 else 200
+            b=box(4,3,width-9,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(width-22,11,8,8,'none' if learn else R,f'stroke="{P}" class="breathe"')
+            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name+(' • learning' if learn else ''),url,26 if k==0 else 20,svg(62,name,b,width)))
         out.append('<p>'+''.join(tiles)+'</p>')
     out.append(section('stats','git status',3,SOURCE+'/actions'))
     stats=read('stats')
