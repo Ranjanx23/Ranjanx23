@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="245" height="59" viewBox="0 0 245 59" role="img">
+<title>GITHUB</title><style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+@media (prefers-reduced-motion:no-preference){
+.in{animation:enter .36s steps(4) backwards;animation-delay:var(--d)}
+.breathe{animation:light 4s ease-in-out infinite}
+.cursor{animation:blink 1.1s steps(1) infinite}
+.shift{animation:glitch 9s steps(1) infinite}
+.run{animation:load 7s steps(1) infinite backwards;animation-delay:var(--d)}
+.count{animation:roll 1ms steps(1) backwards;animation-delay:var(--d)}
+}
+@keyframes enter{0%{opacity:0}45%{opacity:.45}100%{opacity:1}}
+@keyframes light{50%{opacity:.72}}
+@keyframes blink{55%{opacity:0}}
+@keyframes glitch{91%{transform:translateX(3px)}92%{transform:translateX(-2px)}93%{transform:none}}
+@keyframes load{0%{opacity:.15}3%,70%{opacity:1}71%,100%{opacity:.15}}
+@keyframes roll{0%{opacity:0}100%{opacity:1}}</style>
+<defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#ff3047" opacity=".09"/></pattern>
+<radialGradient id="halo"><stop stop-color="#b50019" stop-opacity=".49"/><stop offset="1" stop-color="#480009" stop-opacity="0"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="#000"/><rect x="3" y="2" width="238" height="54" fill="#190308" stroke="#42101a"/><rect x="4" y="2" width="29" height="3" fill="#ff3047" /><text x="19" y="36" font-size="20" fill="#fff1ef" >GITHUB</text><text x="209" y="36" font-size="20" fill="#ff7984" >↗</text>
+<rect width="100%" height="100%" fill="url(#crt)"/></svg>

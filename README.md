@@ -1,16 +1,38 @@
-<img src="./assets/hero.svg" width="100%" alt="YUG • Ranjan Kumar Sahu • Bengaluru, India • Computer Science Student | Open Source Contributor | Building, Learning &amp; Shipping">
+<a href="https://github.com/Ranjanx23/My_portfolio" title="YUG • Ranjan Kumar Sahu • Ranjanx23 • Portfolio source"><img width="100%" src="./assets/hero.svg" alt="YUG • Ranjan Kumar Sahu • Ranjanx23 • Portfolio source"></a>
 
-<img src="./assets/about.svg" width="100%" alt="GSoC preparation • Open source • Java DSA • React • AI agents • Arduino • Bosscoder School of Technology">
+<a href="https://github.com/Ranjanx23?tab=repositories" title="Bengaluru • All projects"><img width="100%" src="./assets/night.svg" alt="Bengaluru • All projects"></a>
 
-<img src="./assets/stack.svg" width="100%" alt="Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs. Learning React, Agentic AI and Arduino.">
+<p align="center"><a href="https://github.com/Ranjanx23?tab=repositories" title="PROJECTS"><img width="25%" src="./assets/nav-0.svg" alt="PROJECTS"></a><a href="https://github.com/search?q=author%3ARanjanx23&amp;type=pullrequests" title="PULL REQUESTS"><img width="25%" src="./assets/nav-1.svg" alt="PULL REQUESTS"></a><a href="https://www.linkedin.com/in/ranjanx08" title="LINKEDIN"><img width="25%" src="./assets/nav-2.svg" alt="LINKEDIN"></a><a href="https://github.com/Ranjanx23/Ranjanx23" title="SOURCE"><img width="25%" src="./assets/nav-3.svg" alt="SOURCE"></a></p>
 
-<img src="./assets/stats.svg" width="100%" alt="Public GitHub statistics • 33 commits, 1 PR, 1 merged PR, 1 issue, 0 stars, 8 repositories">
+<a href="https://github.com/Ranjanx23/Ranjanx23/commits/main" title="about • git log --graph"><img width="100%" src="./assets/section-about.svg" alt="about • git log --graph"></a>
 
-<img src="./assets/languages.svg" width="100%" alt="JavaScript 31.5%, HTML 26.2%, Python 14.1%, TypeScript 12.9%, CSS 10.8%, Java 4.4%, Dockerfile 0.2%">
+<p><a href="https://summerofcode.withgoogle.com/" title="Preparing for Google Summer of Code"><img width="100%" src="./assets/log-0.svg" alt="Preparing for Google Summer of Code"></a><br><a href="https://github.com/dhruvsingla24/dhruvsingla24/commit/e2bb54b" title="Added author credit to a GitHub profile README"><img width="100%" src="./assets/log-1.svg" alt="Added author credit to a GitHub profile README"></a><br><a href="https://github.com/Ranjanx23/JAVA_LAB_QUESTIONS/commit/9a0f114" title="Practising DSA through doubly linked lists"><img width="100%" src="./assets/log-2.svg" alt="Practising DSA through doubly linked lists"></a><br><a href="https://github.com/Ranjanx23/web_dev_assignment/commit/7c0748c" title="Building responsive layouts and learning React"><img width="100%" src="./assets/log-3.svg" alt="Building responsive layouts and learning React"></a><br><a href="https://github.com/Ranjanx23/AI-model/commit/8d29caf" title="Building a voice assistant and exploring AI agents"><img width="100%" src="./assets/log-4.svg" alt="Building a voice assistant and exploring AI agents"></a><br><a href="https://docs.arduino.cc/" title="Testing infrared sensors on an Arduino line follower"><img width="100%" src="./assets/log-5.svg" alt="Testing infrared sensors on an Arduino line follower"></a><br><a href="https://www.bosscoderacademy.com/" title="Studying CS (AI &amp; ML) at Bosscoder School of Technology"><img width="100%" src="./assets/log-6.svg" alt="Studying CS (AI &amp; ML) at Bosscoder School of Technology"></a></p>
 
-<img src="./assets/contributions.svg" width="100%" alt="Current streak, best streak and annual contributions: [1, 2, 50]">
+<a href="https://github.com/Ranjanx23?tab=repositories" title="stack • ls ~/stack"><img width="100%" src="./assets/section-stack.svg" alt="stack • ls ~/stack"></a>
 
-<img src="./assets/projects.svg" width="100%" alt="Selected repositories">
+<p><a href="https://github.com/Ranjanx23?tab=repositories" title="Programming"><img width="20%" src="./assets/category-0.svg" alt="Programming"></a><a href="https://github.com/Ranjanx23/JAVA_LAB_QUESTIONS" title="Java"><img width="20%" src="./assets/tool-java.svg" alt="Java"></a><a href="https://github.com/Ranjanx23/AI-model" title="Python"><img width="20%" src="./assets/tool-python.svg" alt="Python"></a><a href="https://github.com/Ranjanx23/touchgrass-ai" title="JavaScript"><img width="20%" src="./assets/tool-javascript.svg" alt="JavaScript"></a></p>
+
+<p><a href="https://github.com/Ranjanx23?tab=repositories" title="Web dev"><img width="20%" src="./assets/category-1.svg" alt="Web dev"></a><a href="https://github.com/Ranjanx23/web_dev_assignment" title="HTML"><img width="20%" src="./assets/tool-html.svg" alt="HTML"></a><a href="https://github.com/Ranjanx23/My_portfolio" title="CSS"><img width="20%" src="./assets/tool-css.svg" alt="CSS"></a><a href="https://react.dev/learn" title="React • learning"><img width="20%" src="./assets/tool-react.svg" alt="React • learning"></a><a href="https://github.com/Ranjanx23/touchgrass-ai" title="Node.js"><img width="20%" src="./assets/tool-node.js.svg" alt="Node.js"></a></p>
+
+<p><a href="https://github.com/Ranjanx23?tab=repositories" title="Dev tools"><img width="20%" src="./assets/category-2.svg" alt="Dev tools"></a><a href="https://github.com/Ranjanx23/Ranjanx23/commits/main" title="Git"><img width="20%" src="./assets/tool-git.svg" alt="Git"></a><a href="https://github.com/Ranjanx23" title="GitHub"><img width="20%" src="./assets/tool-github.svg" alt="GitHub"></a><a href="https://code.visualstudio.com/" title="VS Code"><img width="20%" src="./assets/tool-vs-code.svg" alt="VS Code"></a><a href="https://cli.github.com/" title="Terminal"><img width="20%" src="./assets/tool-terminal.svg" alt="Terminal"></a></p>
+
+<p><a href="https://github.com/Ranjanx23?tab=repositories" title="AI + robotics"><img width="20%" src="./assets/category-3.svg" alt="AI + robotics"></a><a href="https://github.com/Ranjanx23/AI-model" title="Agentic AI • learning"><img width="20%" src="./assets/tool-agentic-ai.svg" alt="Agentic AI • learning"></a><a href="https://github.com/Ranjanx23/CP_HUD" title="REST APIs"><img width="20%" src="./assets/tool-rest-apis.svg" alt="REST APIs"></a><a href="https://docs.arduino.cc/" title="Arduino • learning"><img width="20%" src="./assets/tool-arduino.svg" alt="Arduino • learning"></a></p>
+
+<a href="https://github.com/Ranjanx23/Ranjanx23/actions" title="stats • git status"><img width="100%" src="./assets/section-stats.svg" alt="stats • git status"></a>
+
+<p align="center"><a href="https://github.com/search?q=author%3ARanjanx23&amp;type=commits" title="33 commits"><img width="33%" src="./assets/metric-0.svg" alt="33 commits"></a><a href="https://github.com/search?q=author%3ARanjanx23&amp;type=pullrequests" title="1 PR"><img width="33%" src="./assets/metric-1.svg" alt="1 PR"></a><a href="https://github.com/search?q=author%3ARanjanx23+is%3Amerged&amp;type=pullrequests" title="1 merged PR"><img width="33%" src="./assets/metric-2.svg" alt="1 merged PR"></a></p>
+
+<p align="center"><a href="https://github.com/search?q=author%3ARanjanx23&amp;type=issues" title="1 issue"><img width="33%" src="./assets/metric-3.svg" alt="1 issue"></a><a href="https://github.com/Ranjanx23?tab=repositories&amp;sort=stargazers" title="0 stars"><img width="33%" src="./assets/metric-4.svg" alt="0 stars"></a><a href="https://github.com/Ranjanx23?tab=repositories" title="8 repositories"><img width="33%" src="./assets/metric-5.svg" alt="8 repositories"></a></p>
+
+<p align="center"><a href="https://github.com/Ranjanx23#year-list-container" title="Current streak 1"><img width="33%" src="./assets/metric-6.svg" alt="Current streak 1"></a><a href="https://github.com/Ranjanx23#year-list-container" title="Longest streak 2"><img width="33%" src="./assets/metric-7.svg" alt="Longest streak 2"></a><a href="https://github.com/Ranjanx23#year-list-container" title="Contributions 50"><img width="33%" src="./assets/metric-8.svg" alt="Contributions 50"></a></p>
+
+<a href="https://github.com/Ranjanx23?tab=repositories" title="Languages"><img width="100%" src="./assets/lang-title.svg" alt="Languages"></a>
+
+<p><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=javascript" title="JavaScript 31.5%"><img width="100%" src="./assets/lang-0.svg" alt="JavaScript 31.5%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=html" title="HTML 26.2%"><img width="100%" src="./assets/lang-1.svg" alt="HTML 26.2%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=python" title="Python 14.1%"><img width="100%" src="./assets/lang-2.svg" alt="Python 14.1%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=typescript" title="TypeScript 12.9%"><img width="100%" src="./assets/lang-3.svg" alt="TypeScript 12.9%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=css" title="CSS 10.8%"><img width="100%" src="./assets/lang-4.svg" alt="CSS 10.8%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=java" title="Java 4.4%"><img width="100%" src="./assets/lang-5.svg" alt="Java 4.4%"></a><br><a href="https://github.com/Ranjanx23?tab=repositories&amp;language=dockerfile" title="Dockerfile 0.2%"><img width="100%" src="./assets/lang-6.svg" alt="Dockerfile 0.2%"></a></p>
+
+<a href="https://github.com/Ranjanx23#year-list-container" title="Current streak, best streak and annual contributions: [1, 2, 50]"><img width="100%" src="./assets/contributions.svg" alt="Current streak, best streak and annual contributions: [1, 2, 50]"></a>
+
+<a href="https://github.com/Ranjanx23?tab=repositories" title="Browse all projects"><img width="100%" src="./assets/projects.svg" alt="Browse all projects"></a>
 
 <a href="https://github.com/Ranjanx23/touchgrass-ai"><img width="49%" src="./assets/project-1.svg" alt="touchgrass-ai • An open-weight AI app that generates personalized outdoor missions to help people spend less time on screens."></a> <a href="https://github.com/Ranjanx23/CP_HUD"><img width="49%" src="./assets/project-2.svg" alt="CP_HUD • JavaScript"></a>
 
@@ -18,13 +40,15 @@
 
 **Live demo**　<a href="https://cp-hud.vercel.app">CP_HUD ↗</a>
 
-<img src="./assets/activity.svg" width="100%" alt="Recent public pull requests and issues">
+<a href="https://github.com/search?q=author%3ARanjanx23&amp;type=pullrequests" title="open_source • git log --all"><img width="100%" src="./assets/section-open_source.svg" alt="open_source • git log --all"></a>
 
-[dhruvsingla24 #2](https://github.com/dhruvsingla24/dhruvsingla24/pull/2) · [CP_HUD #1](https://github.com/Ranjanx23/CP_HUD/issues/1)
+<p><a href="https://github.com/dhruvsingla24/dhruvsingla24/pull/2" title="dhruvsingla24/dhruvsingla24/pull/2"><img width="100%" src="./assets/event-0.svg" alt="dhruvsingla24/dhruvsingla24/pull/2"></a><br><a href="https://github.com/Ranjanx23/CP_HUD/issues/1" title="Ranjanx23/CP_HUD/issues/1"><img width="100%" src="./assets/event-1.svg" alt="Ranjanx23/CP_HUD/issues/1"></a></p>
 
-**`$ connect`**　[GitHub](https://github.com/Ranjanx23) · [LinkedIn](https://www.linkedin.com/in/ranjanx08) · [CodeChef](https://www.codechef.com/users/iyug) · [Codeforces](https://codeforces.com/profile/iyug) · [Portfolio source](https://github.com/Ranjanx23/My_portfolio)
+<a href="https://summerofcode.withgoogle.com/" title="GSoC preparation"><img width="100%" src="./assets/goal.svg" alt="GSoC preparation"></a>
 
-<img src="./assets/footer.svg" width="100%" alt="Keep building. Keep shipping.">
+<p align="center"><a href="https://github.com/Ranjanx23" title="GITHUB"><img width="25%" src="./assets/social-0.svg" alt="GITHUB"></a><a href="https://www.linkedin.com/in/ranjanx08" title="LINKEDIN"><img width="25%" src="./assets/social-1.svg" alt="LINKEDIN"></a><a href="https://www.codechef.com/users/iyug" title="CODECHEF"><img width="25%" src="./assets/social-2.svg" alt="CODECHEF"></a><a href="https://codeforces.com/profile/iyug" title="CODEFORCES"><img width="25%" src="./assets/social-3.svg" alt="CODEFORCES"></a></p>
+
+<a href="https://github.com/Ranjanx23/Ranjanx23/actions/workflows/update-profile.yml" title="View the latest profile refresh"><img width="100%" src="./assets/footer.svg" alt="View the latest profile refresh"></a>
 
 <details><summary>Data &amp; commit references</summary>
 

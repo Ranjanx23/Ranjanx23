@@ -612,3 +612,5 @@ The calendar counts GitHub contributions over 365 UTC dates, including today. Bo
         if old.stem not in assets:
             old.unlink()
     (root / "README.md").write_text("\n\n".join(md) + "\n")
+    from arcade import assemble
+    assemble(root)

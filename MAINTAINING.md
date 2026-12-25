@@ -20,3 +20,5 @@ Edit CHOICE in scripts/fetch_data.py to change the fallback order. Update the in
 The 50 × 50 luminance grid in scripts/portrait.txt comes from the supplied GitHub screenshot. The renderer uses it when a fetched avatar looks like a symmetric or low-detail identicon. A failed avatar request aborts the refresh. The initial calendar and source-byte chart come from the 25 December 2026 profile export. A successful refresh replaces them with newly fetched values. Repository descriptions missing on GitHub use short curated summaries for CP_HUD and Bank-Acc-System-java.
 
 The activity timeline uses GitHub's update dates. The command headings are visual labels. The fetcher uses API calls for pinned repositories. Search counts reflect the public GitHub index and can differ from calendar totals.
+
+The arcade renderer splits the panels into real Markdown links after each refresh. Edit scripts/arcade.py for the destinations and skyline. Keep the base panel layout and tile extraction in sync. Run the tests before changing panel coordinates.
