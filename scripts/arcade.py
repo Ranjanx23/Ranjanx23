@@ -81,13 +81,13 @@ def assemble(root):
         rows.append(tile('log-'+str(i),line,url,data=svg(54,line,b)))
     out.append('<p>'+ '<br>'.join(rows)+'</p>')
     out.append(section('stack','ls ~/stack',2,REPOS))
-    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('Node.js',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('REST APIs',BASE+'/CP_HUD'),('Ollama',BASE+'/touchgrass-ai'),('Express',BASE+'/touchgrass-ai')]
-    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,6),('Dev tools',6,10),('Backend',10,13)]):
+    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('Node.js',BASE+'/touchgrass-ai'),('Express',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('Agentic AI',BASE+'/AI-model'),('Prompting',BASE+'/touchgrass-ai'),('Ollama',BASE+'/touchgrass-ai'),('REST APIs',BASE+'/CP_HUD')]
+    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,7),('Dev tools',7,11),('AI & APIs',11,15)]):
         tiles=[tile('category-'+str(k),label,REPOS,20,svg(62,label,txt(9,37,label,17,P),200))]
         for name,url in tech[a:z]:
-            width=260 if k!=2 else 200
+            width=260 if k==0 else 200
             b=box(4,3,width-9,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(width-22,11,8,8,R,f'stroke="{P}" class="breathe"')
-            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name,url,26 if k!=2 else 20,svg(62,name,b,width)))
+            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name,url,26 if k==0 else 20,svg(62,name,b,width)))
         out.append('<p>'+''.join(tiles)+'</p>')
     out.append(section('stats','git status',3,SOURCE+'/actions'))
     stats=read('stats')

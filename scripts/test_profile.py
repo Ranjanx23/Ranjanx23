@@ -80,12 +80,14 @@ class RenderTest(unittest.TestCase):
                 return [file.read_bytes() for file in sorted(root.rglob("*.svg"))]
 
             first = render()
-            self.assertEqual(len(first), 57)
+            self.assertEqual(len(first), 59)
             import re
             page = (root / "README.md").read_text()
             self.assertEqual(page.count("<img "), len(re.findall(r'<a href="https://[^"]+"[^>]*><img ', page)))
             for asset in re.findall(r'src="([^"]+)"', page):
                 g.ElementTree.parse(root / asset)
+            for skill in ("Python", "Prompting", "Agentic AI"):
+                self.assertIn(f'alt="{skill}"', page)
             self.assertEqual(first, render())
 
 

@@ -227,6 +227,8 @@ def icon(name, x, y):
         "GitHub": "M8 24C-1 20 0 8 5 7L5 2L11 5H17L23 2V7C28 9 29 20 19 23V27M9 27V23Q4 25 2 21M8 23L10 21M19 23L18 21",
         "VS Code": "M1 8L5 5L20 16V2L27 5V23L20 26V12L5 23L1 20L20 2M1 8L20 26",
         "Terminal": "M1 4H27V24H1ZM6 10L11 14L6 18M15 18H21",
+        "Agentic AI":"M14 1Q14 14 1 14Q14 14 14 27Q14 14 27 14Q14 14 14 1ZM23 1V7M20 4H26",
+        "Prompting":"M2 3H26V21H12L6 27V21H2ZM7 8L12 12L7 16M15 16H21",
         "Ollama":"M4 18V3L10 10Q14 8 18 10L24 3V18Q23 26 14 26T4 18M9 16v1M19 16v1M12 21h4",
         "Express":"M2 14H12C12 5 2 6 2 14S10 22 12 19M15 8L26 21M15 21L26 8",
         "REST APIs": "M8 3Q4 3 5 10L2 14L5 18Q4 25 8 25M20 3Q24 3 23 10L26 14L23 18Q24 25 20 25M11 20L17 8",
@@ -249,9 +251,9 @@ def stack():
     for i, (label, items) in enumerate(
         [
             ("Programming", "Java Python JavaScript"),
-            ("Web development", "HTML CSS Node.js"),
+            ("Web development", "HTML CSS Node.js Express"),
             ("Developer tools", "Git GitHub VS_Code Terminal"),
-            ("Backend", "REST_APIs Ollama Express"),
+            ("AI & APIs", "Agentic_AI Prompting Ollama REST_APIs"),
         ]
     ):
         y = 83 + 64 * i
@@ -520,7 +522,7 @@ def build(root, avatar, days, selected, langs, items, nums):
         ),
         banner(
             "stack",
-            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs, Express and Ollama.",
+            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, Agentic AI, Prompting, REST APIs, Express and Ollama.",
         ),
         banner(
             "stats",
