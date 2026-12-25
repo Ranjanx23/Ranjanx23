@@ -4,11 +4,11 @@
 
 <img src="./assets/stack.svg" width="100%" alt="Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs. Learning React, Agentic AI and Arduino.">
 
-<img src="./assets/stats.svg" width="100%" alt="Public GitHub statistics • 31 commits, 1 PR, 1 merged PR, 1 issue, 0 stars, 7 repositories">
+<img src="./assets/stats.svg" width="100%" alt="Public GitHub statistics • 33 commits, 1 PR, 1 merged PR, 1 issue, 0 stars, 8 repositories">
 
 <img src="./assets/languages.svg" width="100%" alt="JavaScript 31.5%, HTML 26.2%, Python 14.1%, TypeScript 12.9%, CSS 10.8%, Java 4.4%, Dockerfile 0.2%">
 
-<img src="./assets/contributions.svg" width="100%" alt="Current streak, best streak and annual contributions: [1, 2, 47]">
+<img src="./assets/contributions.svg" width="100%" alt="Current streak, best streak and annual contributions: [1, 2, 50]">
 
 <img src="./assets/projects.svg" width="100%" alt="Selected repositories">
 
