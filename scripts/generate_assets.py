@@ -204,10 +204,9 @@ def about():
         ("9a0f114", "java", "Practising DSA through doubly linked lists"),
         ("7c0748c", "web", "Building responsive layouts and learning React"),
         ("8d29caf", "agents", "Building a voice assistant and exploring AI agents"),
-        ("lab", "robot", "Testing infrared sensors on an Arduino line follower"),
         ("root", "study", "Studying CS (AI & ML) at Bosscoder School of Technology"),
     ]
-    b = path("M47 102V366 M47 102Q47 124 69 124V300Q69 322 47 322", "#af1028", 3)
+    b = path("M47 102V322 M47 102Q47 124 69 124V300Q69 322 47 322", "#af1028", 3)
     for j, (sha, label, line) in enumerate(rows):
         y = 102 + 44 * j
         b += (
@@ -217,7 +216,7 @@ def about():
             + txt(231, y + 5, label, 16, R, 'text-anchor="middle"')
             + txt(287, y + 6, line, 19)
         )
-    return panel("about", "git log --graph", 1, 402, b)
+    return panel("about", "git log --graph", 1, 358, b)
 
 
 def icon(name, x, y):
@@ -228,9 +227,10 @@ def icon(name, x, y):
         "GitHub": "M8 24C-1 20 0 8 5 7L5 2L11 5H17L23 2V7C28 9 29 20 19 23V27M9 27V23Q4 25 2 21M8 23L10 21M19 23L18 21",
         "VS Code": "M1 8L5 5L20 16V2L27 5V23L20 26V12L5 23L1 20L20 2M1 8L20 26",
         "Terminal": "M1 4H27V24H1ZM6 10L11 14L6 18M15 18H21",
-        "Agentic AI": "M14 1V7M3 7H25V24H3ZM8 13v3M20 13v3M11 20h6M1 13v5M27 13v5",
+        "Agentic AI":"M14 1Q14 14 1 14Q14 14 14 27Q14 14 27 14Q14 14 14 1ZM23 1V7M20 4H26",
+        "Ollama":"M4 18V3L10 10Q14 8 18 10L24 3V18Q23 26 14 26T4 18M9 16v1M19 16v1M12 21h4",
+        "Express":"M2 14H12C12 5 2 6 2 14S10 22 12 19M15 8L26 21M15 21L26 8",
         "REST APIs": "M8 3Q4 3 5 10L2 14L5 18Q4 25 8 25M20 3Q24 3 23 10L26 14L23 18Q24 25 20 25M11 20L17 8",
-        "Arduino": "M14 14C6 -6 -6 24 7 22C15 22 15 6 21 6C31 6 29 34 14 14M4 14h5M19 14h5M21.5 12v4",
     }
     if name == "React":
         draw = "".join(
@@ -262,7 +262,7 @@ def stack():
             ("Programming", "Java Python JavaScript"),
             ("Web development", "HTML CSS React Node.js"),
             ("Developer tools", "Git GitHub VS_Code Terminal"),
-            ("AI & robotics", "Agentic_AI REST_APIs Arduino"),
+            ("AI & APIs", "Agentic_AI REST_APIs Ollama Express"),
         ]
     ):
         y = 83 + 64 * i
@@ -270,7 +270,7 @@ def stack():
         for j, name in enumerate(items.split()):
             name = name.replace("_", " ")
             x = 222 + 188 * j
-            learning = name in ("React", "Agentic AI", "Arduino")
+            learning = name in ("React", "Agentic AI")
             b += (
                 box(x, y, 178, 47, "#100407", f'stroke="{D}"')
                 + icon(name, x + 10, y + 9)
@@ -399,6 +399,8 @@ def contributions(days):
     for i, c in enumerate(["#1e1014", "#800b22", "#bd0a28", "#fa1537", "#ff6571"]):
         b += box(823 + i * 18, 290, 14, 14, c)
     b += txt(777, 303, "less", 14, M) + txt(922, 303, "more", 14, M)
+    from scenes import trail
+    b+=trail(528,296,19)
     return panel("streak", "git log --since=1.year", 4, 332, b)
 
 
@@ -440,7 +442,8 @@ def card(r):
             'text-anchor="end"',
         )
     )
-    return svg(228, name + " • " + summary, b, 490)
+    from scenes import cover
+    return svg(336, name + " • " + summary, cover(name) + '<g transform="translate(0 108)">'+b+'</g>', 490)
 
 
 def activity(items):
@@ -507,6 +510,8 @@ def footer():
         + txt(35, 243, "> Keep building. Keep shipping.", 23, R)
         + box(477, 240, 15, 4, R, 'class="cursor"')
     )
+    from scenes import orbit
+    b+=orbit()
     return svg(278, "Push animation • Keep building. Keep shipping.", b)
 
 
@@ -530,11 +535,11 @@ def build(root, avatar, days, selected, langs, items, nums):
         banner("hero", "YUG • Ranjan Kumar Sahu • Bengaluru, India • " + INTRO),
         banner(
             "about",
-            "GSoC preparation • Open source • Java DSA • React • AI agents • Arduino • Bosscoder School of Technology",
+            "GSoC preparation • Open source • Java DSA • React • AI agents • Bosscoder School of Technology",
         ),
         banner(
             "stack",
-            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs. Learning React, Agentic AI and Arduino.",
+            "Java, Python, JavaScript, HTML, CSS, Node.js, Git, GitHub, VS Code, Terminal, REST APIs, Express and Ollama. Learning React and Agentic AI.",
         ),
         banner(
             "stats",

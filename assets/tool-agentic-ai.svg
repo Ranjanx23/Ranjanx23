@@ -16,5 +16,5 @@
 @keyframes roll{0%{opacity:0}100%{opacity:1}}</style>
 <defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#ff3047" opacity=".09"/></pattern>
 <radialGradient id="halo"><stop stop-color="#b50019" stop-opacity=".49"/><stop offset="1" stop-color="#480009" stop-opacity="0"/></radialGradient></defs>
-<rect width="100%" height="100%" fill="#000"/><rect x="4" y="3" width="191" height="55" fill="#110408" stroke="#42101a"/><g transform="translate(15 16)"><path d="M14 1V7M3 7H25V24H3ZM8 13v3M20 13v3M11 20h6M1 13v5M27 13v5" stroke="#ff7984" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><text x="54" y="37" font-size="18" fill="#fff1ef" >Agentic AI</text><rect x="178" y="11" width="8" height="8" fill="none" stroke="#ff7984" class="breathe"/>
+<rect width="100%" height="100%" fill="#000"/><rect x="4" y="3" width="191" height="55" fill="#110408" stroke="#42101a"/><g transform="translate(15 16)"><path d="M14 1Q14 14 1 14Q14 14 14 27Q14 14 27 14Q14 14 14 1ZM23 1V7M20 4H26" stroke="#ff7984" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><text x="54" y="37" font-size="18" fill="#fff1ef" >Agentic AI</text><rect x="178" y="11" width="8" height="8" fill="none" stroke="#ff7984" class="breathe"/>
 <rect width="100%" height="100%" fill="url(#crt)"/></svg>

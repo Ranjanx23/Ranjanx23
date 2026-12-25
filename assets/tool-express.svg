@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="62" viewBox="0 0 200 62" role="img">
-<title>Arduino</title><style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+<title>Express</title><style>text{font-family:'DejaVu Sans Mono',Consolas,monospace}
 @media (prefers-reduced-motion:no-preference){
 .in{animation:enter .36s steps(4) backwards;animation-delay:var(--d)}
 .breathe{animation:light 4s ease-in-out infinite}
@@ -16,5 +16,5 @@
 @keyframes roll{0%{opacity:0}100%{opacity:1}}</style>
 <defs><pattern id="crt" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#ff3047" opacity=".09"/></pattern>
 <radialGradient id="halo"><stop stop-color="#b50019" stop-opacity=".49"/><stop offset="1" stop-color="#480009" stop-opacity="0"/></radialGradient></defs>
-<rect width="100%" height="100%" fill="#000"/><rect x="4" y="3" width="191" height="55" fill="#110408" stroke="#42101a"/><g transform="translate(15 16)"><path d="M14 14C6 -6 -6 24 7 22C15 22 15 6 21 6C31 6 29 34 14 14M4 14h5M19 14h5M21.5 12v4" stroke="#ff7984" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><text x="54" y="37" font-size="18" fill="#fff1ef" >Arduino</text><rect x="178" y="11" width="8" height="8" fill="none" stroke="#ff7984" class="breathe"/>
+<rect width="100%" height="100%" fill="#000"/><rect x="4" y="3" width="191" height="55" fill="#110408" stroke="#42101a"/><g transform="translate(15 16)"><path d="M2 14H12C12 5 2 6 2 14S10 22 12 19M15 8L26 21M15 21L26 8" stroke="#ff7984" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/></g><text x="54" y="37" font-size="18" fill="#fff1ef" >Express</text><rect x="178" y="11" width="8" height="8" fill="#ff3047" stroke="#ff7984" class="breathe"/>
 <rect width="100%" height="100%" fill="url(#crt)"/></svg>

@@ -1,5 +1,6 @@
 """Clickable SVG tiles for GitHub's image-only Markdown renderer."""
 import random,re
+from scenes import trail,emblem,grid
 from html import escape,unescape
 from urllib.parse import quote
 from generate_assets import BASE,USER,box,txt,path,svg,panel,icon,node,R,W,P,M,D,ElementTree
@@ -54,20 +55,20 @@ def assemble(root):
             (folder/(key+'.svg')).write_text(data+'\n')
         return f'<a href="{escape(url)}" title="{escape(label)}"><img width="{width}%" src="./assets/{key}.svg" alt="{escape(label)}"></a>'
     def section(name,cmd,num,url,extra=''):
-        data=panel(name,cmd,num,74,txt(870,43,'↗',21,P)+txt(605,42,extra,15,M))
+        data=panel(name,cmd,num,74,(trail(601,33,20) if not extra else '')+txt(870,43,'↗',21,P)+txt(605,42,extra,15,M))
         return tile('section-'+name,name+' • '+cmd,url,data=data)
     def row(links):
         return '<p align="center">'+''.join(links)+'</p>'
     def dock(prefix,links):
         buttons=[]
         for i,(label,url) in enumerate(links):
-            b=box(3,2,238,54,'#190308',f'stroke="{D}"')+box(4,2,29,3,R)+txt(19,36,label,20,W)+txt(209,36,'↗',20,P)
+            b=box(3,2,238,54,'#240410',f'stroke="{D}"')+box(4,2,29,3,R)+txt(19,36,label,20,W)+txt(209,36,'↗',20,P)
             buttons.append(tile(prefix+str(i),label,url,25,svg(59,label,b,245)))
         return row(buttons)
     out=[tile('hero','YUG • Ranjan Kumar Sahu • '+USER+' • Portfolio source',BASE+'/My_portfolio'),tile('night','Bengaluru • All projects',REPOS,data=skyline()),dock('nav-', [('PROJECTS',REPOS),('PULL REQUESTS',SEARCH+'&type=pullrequests'),('LINKEDIN',LINKED),('SOURCE',SOURCE)])]
     out.append(section('about','git log --graph',1,SOURCE+'/commits/main'))
     commits=re.findall(r'\]\((https://github.com/[^)]+/commit/[^)]+)\)',md)
-    urls=[GSoC,*commits,'https://docs.arduino.cc/','https://www.bosscoderacademy.com/']
+    urls=[GSoC,*commits,'https://www.bosscoderacademy.com/']
     about=read('about')
     rows=[]
     for i,url in enumerate(urls):
@@ -76,18 +77,18 @@ def assemble(root):
         sha,line=vals
         tag=re.search(f'<text [^>]*y="{y+5}"[^>]*>([^<]+)',about)[1]
         x=63 if 0<i<5 else 43
-        b=path('M43 0V54'+(' M63 0V54' if 0<i<5 else ' M43 27L63 47V54' if i==0 else ' M63 0L43 27' if i==5 else ''), '#9c1027',3)
+        b=box(0,0,1000,54,'#0b0104' if i%2 else '#030001')+path('M43 0V54'+(' M63 0V54' if 0<i<5 else ' M43 27L63 47V54' if i==0 else ' M63 0L43 27' if i==5 else ''), '#9c1027',3)
         b+=node(x,27)+txt(85,33,sha,17,P)+box(170,11,80,31,'#320810')+txt(210,32,tag,16,P,'text-anchor="middle"')+txt(266,33,line,19)+txt(956,33,'↗',19,R)
         rows.append(tile('log-'+str(i),line,url,data=svg(54,line,b)))
     out.append('<p>'+ '<br>'.join(rows)+'</p>')
     out.append(section('stack','ls ~/stack',2,REPOS,'■ IN USE  □ LEARNING'))
-    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('React','https://react.dev/learn'),('Node.js',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('Agentic AI',BASE+'/AI-model'),('REST APIs',BASE+'/CP_HUD'),('Arduino','https://docs.arduino.cc/')]
-    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,7),('Dev tools',7,11),('AI + robotics',11,14)]):
+    tech=[('Java',BASE+'/JAVA_LAB_QUESTIONS'),('Python',BASE+'/AI-model'),('JavaScript',BASE+'/touchgrass-ai'),('HTML',BASE+'/web_dev_assignment'),('CSS',BASE+'/My_portfolio'),('React','https://react.dev/learn'),('Node.js',BASE+'/touchgrass-ai'),('Git',SOURCE+'/commits/main'),('GitHub',BASE),('VS Code','https://code.visualstudio.com/'),('Terminal','https://cli.github.com/'),('Agentic AI',BASE+'/AI-model'),('REST APIs',BASE+'/CP_HUD'),('Ollama',BASE+'/touchgrass-ai'),('Express',BASE+'/touchgrass-ai')]
+    for k,(label,a,z) in enumerate([('Programming',0,3),('Web dev',3,7),('Dev tools',7,11),('AI + APIs',11,15)]):
         tiles=[tile('category-'+str(k),label,REPOS,20,svg(62,label,txt(9,37,label,17,P),200))]
         for name,url in tech[a:z]:
-            learn=name in ('React','Agentic AI','Arduino')
+            learn=name in ('React','Agentic AI')
             b=box(4,3,191,55,'#110408',f'stroke="{D}"')+icon(name,15,16)+txt(54,37,name,18)+box(178,11,8,8,'none' if learn else R,f'stroke="{P}" class="breathe"')
-            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name+(' • learning' if learn else ''),url,20,svg(62,name,b,200)))
+            tiles.append(tile('tool-'+name.lower().replace(' ','-'),name+(' • learning' if learn else ''),url,26 if k==0 else 20,svg(62,name,b,200)))
         out.append('<p>'+''.join(tiles)+'</p>')
     out.append(section('stats','git status',3,SOURCE+'/actions'))
     stats=read('stats')
@@ -100,7 +101,7 @@ def assemble(root):
         x,y=34+i%3*316,84+i//3*103
         body=stats[offsets[i]:offsets[i+1]]
         label=re.search('<text [^>]+>([^<]+)',body)[1]
-        data=svg(101,label,f'<g transform="translate({6-x} {4-y})">'+body+'</g>'+txt(276,32,'↗',19,P),312)
+        data=svg(101,label,f'<g transform="translate({6-x} {4-y})">'+body+'</g>'+txt(276,32,'↗',19,P)+emblem(i),312)
         data=re.sub(r'<style>.*?</style>',re.search(r'<style>.*?</style>',stats,re.S)[0],data,flags=re.S)
         tiles.append(tile('metric-'+str(i),numbers[i] if i<6 else label+' '+numbers[i],url,33,data))
         if i%3==2:out.append(row(tiles));tiles=[]
@@ -115,7 +116,7 @@ def assemble(root):
         bars.append(tile('lang-'+str(i),name+' '+percent,REPOS+'&language='+quote(name.lower()),data=svg(36,name,f'<g transform="translate(0 {25-int(y)})">'+body+'</g>')))
     if bars:out.append('<p>'+'<br>'.join(bars)+'</p>')
     out.append(tile('contributions',re.search('alt="([^"]+)"',parts[5])[1],BASE+'#year-list-container'))
-    out.append(tile('projects','Browse all projects',REPOS))
+    out.append(tile('projects','Browse all projects',REPOS,data=grid()))
     out.extend(p for p in parts if 'src="./assets/project-' in p or p.startswith('**Live demo'))
     out.append(section('open_source','git log --all',6,SEARCH+'&type=pullrequests'))
     activity=read('activity')
@@ -128,6 +129,7 @@ def assemble(root):
         rows.append(tile('event-'+str(i),url.split('github.com/')[1],url,data=svg(72,url,b)))
     if rows:out.append('<p>'+'<br>'.join(rows)+'</p>')
     out.append(tile('goal','GSoC preparation',GSoC,data=svg(58,'GSoC',txt(35,36,'GOAL   Prepare for GSoC through open-source contributions  ↗',19,P))))
+    out.append(section('connect','whoami --links',7,LINKED))
     out.append(dock('social-', [('GITHUB',BASE),('LINKEDIN',LINKED),('CODECHEF','https://www.codechef.com/users/iyug'),('CODEFORCES','https://codeforces.com/profile/iyug')]))
     out.append(tile('footer','View the latest profile refresh',SOURCE+'/actions/workflows/update-profile.yml'))
     out.append(md[md.index('<details>'):].strip())
