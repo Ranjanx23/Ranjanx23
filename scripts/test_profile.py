@@ -88,6 +88,10 @@ class RenderTest(unittest.TestCase):
                 g.ElementTree.parse(root / asset)
             for skill in ("Python", "Prompting", "Agentic AI"):
                 self.assertIn(f'alt="{skill}"', page)
+            for key in ("tool-java", "lang-0"):
+                mark = (root / "assets" / (key + ".svg")).read_text()
+                self.assertIn("#0074BD", mark)
+                self.assertIn("#EA2D2E", mark)
             self.assertEqual(first, render())
 
 

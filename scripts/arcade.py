@@ -132,3 +132,5 @@ def assemble(root):
     out.append(tile('footer','View the latest profile refresh',SOURCE+'/actions/workflows/update-profile.yml'))
     out.append(md[md.index('<details>'):].strip())
     (root/'README.md').write_text('\n\n'.join(out)+'\n')
+    from spectrum import apply
+    apply(folder)
